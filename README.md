@@ -28,7 +28,7 @@ With demo mode on, the login page has one-click demo buttons for both roles. You
 | Administrator | `admin@wayfare.demo` | `Wayfare123!` |
 | Passenger | `rider@wayfare.demo` | `Wayfare123!` |
 
-To run with your own first administrator, use a fresh database, set `DEMO_MODE=false`, and set both `ADMIN_EMAIL` and `ADMIN_PASSWORD` before starting. Turning off demo mode leaves any existing demo data in the database. Set `COOKIE_SECURE=true` when serving over HTTPS outside local development.
+To run with your own first administrator, use a fresh database, set `DEMO_MODE=false`, and set both `ADMIN_EMAIL` and `ADMIN_PASSWORD` before starting. Turning off demo mode leaves any existing demo data in the database. Set `COOKIE_SECURE=true` when serving over HTTPS http://localhost:5174/  outside local development.
 
 ## A three-minute interview demo
 
