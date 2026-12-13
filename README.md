@@ -19,7 +19,7 @@ npm run build
 npm start
 ```
 
-Open http://localhost:3000. For frontend development with hot reload, run `npm run dev` and open the Vite URL it prints. That command uses port 3000 for the API and proxies API calls from Vite.
+Open http://localhost:5174/. For frontend development with hot reload, run `npm run dev` and open the Vite URL it prints. That command uses port 3000 for the API and proxies API calls from Vite.
 
 With demo mode on, the login page has one-click demo buttons for both roles. You can also use these credentials:
 
@@ -28,7 +28,7 @@ With demo mode on, the login page has one-click demo buttons for both roles. You
 | Administrator | `admin@wayfare.demo` | `Wayfare123!` |
 | Passenger | `rider@wayfare.demo` | `Wayfare123!` |
 
-To run with your own first administrator, use a fresh database, set `DEMO_MODE=false`, and set both `ADMIN_EMAIL` and `ADMIN_PASSWORD` before starting. Turning off demo mode leaves any existing demo data in the database. Set `COOKIE_SECURE=true` when serving over HTTPS http://localhost:5174/  outside local development.
+To run with your own first administrator, use a fresh database, set `DEMO_MODE=false`, and set both `ADMIN_EMAIL` and `ADMIN_PASSWORD` before starting. Turning off demo mode leaves any existing demo data in the database. Set `COOKIE_SECURE=true` when serving over HTTPS outside local development.
 
 ## A three-minute interview demo
 
