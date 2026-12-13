@@ -19,7 +19,7 @@ npm run build
 npm start
 ```
 
-Open http://localhost:5174/. For frontend development with hot reload, run `npm run dev` and open the Vite URL it prints. That command uses port 3000 for the API and proxies API calls from Vite.
+Open http://localhost:3000. For frontend development with hot reload, run `npm run dev` and open the Vite URL it prints. That command uses port 3000 for the API and proxies API calls from Vite.
 
 With demo mode on, the login page has one-click demo buttons for both roles. You can also use these credentials:
 
